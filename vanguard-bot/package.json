@@ -1,0 +1,19 @@
+{
+  "name": "vanguard-bot",
+  "version": "1.0.0",
+  "description": "Vanguard Systems Discord bot (reports/appeals/audit + links)",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy-commands.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5"
+  }
+}
